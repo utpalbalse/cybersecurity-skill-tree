@@ -1,0 +1,436 @@
+# Every area and topic on the map. After a change, run: python3 tools/build.py
+#   @ area id | Area name | group (start, defend, govern, attack, build, devices) | what it is about
+#   topic id | Topic name | level (1 basic, 2 intermediate, 3 advanced) | ids of topics to learn first | what it covers
+
+@ base | Computers and networks | start | How machines, systems, and networks work. Every area builds on this.
+computers | How computers work | 1 | | CPU, memory, storage, binary and hex, what happens when a program runs
+linux | Linux | 1 | computers | File tree, permissions, users, processes, services, packages
+windows | Windows | 1 | computers | Accounts, NTFS permissions, registry, services, updates
+net | Networking | 1 | computers | OSI and TCP/IP models, addresses, subnets, ports, switching, routing, NAT
+internals | Operating system internals | 2 | linux windows | Processes, threads, virtual memory, system calls, user and kernel mode
+sysadmin | Running systems | 1 | linux windows net | Users, patches, backups, monitoring, change control
+virt | Virtual machines and a lab | 1 | linux windows net | Hypervisors, snapshots, virtual networks, why isolation matters
+protocols | Core protocols | 1 | net | DNS, DHCP, ARP, SMTP, FTP, SSH, SMB, RDP, LDAP, NTP
+web | How the web works | 1 | net | HTTP, browsers, HTML, cookies, sessions, APIs
+cloudbasics | Cloud basics | 1 | net | Regions, compute, storage, virtual networks, billing
+
+@ code | Programming and data | start | Enough code to automate work, read software, and question data.
+python | Python | 1 | | Types, functions, files, errors, libraries
+shell | Bash and PowerShell | 1 | linux windows | Pipes, variables, loops, exit codes, PowerShell objects
+regex | Text and data formats | 1 | | Regular expressions, JSON, XML, CSV, Base64 and other encodings
+c | C and memory | 2 | computers | Pointers, arrays, the stack and heap, compiling and linking
+git | Git | 1 | python | Commits, branches, merges, pull requests
+sql | Databases and SQL | 1 | python | Tables, keys, joins, indexes, permissions, NoSQL stores
+apis | APIs | 1 | python web | REST, tokens, webhooks, rate limits, pagination
+js | JavaScript | 2 | python web | The DOM, events, promises, modules
+go | Go and Rust | 2 | python | Static types, concurrency, ownership, error handling
+asm | Assembly | 2 | c | Registers, instructions, calling conventions on x86-64 and ARM
+stats | Data analysis | 2 | sql | Averages, distributions, base rates, sampling, charts
+swe | Software engineering | 2 | git | Testing, code review, CI/CD, design, technical debt
+
+@ core | Security core | start | The ideas every security job assumes you know.
+principles | Security principles | 1 | | Confidentiality, integrity, availability, least privilege, defense in depth
+crypto | Cryptography basics | 1 | computers | Hashing, symmetric and public-key encryption, signatures, key exchange
+threats | Threats and attacks | 1 | principles net | Malware, phishing, denial of service, insiders, supply chain attacks
+law | Law and ethics | 1 | principles | Authorization, scope, computer crime law, disclosure
+auth | Authentication and access control | 1 | principles crypto | Passwords, MFA, passkeys, sessions, roles, access lists
+tls | TLS and certificates | 1 | crypto protocols | Certificate authorities, chains of trust, handshakes, expiry
+vulns | Vulnerabilities and CVEs | 1 | threats | CVE, CWE, CVSS, EPSS, known-exploited lists, patches
+attack | MITRE ATT&CK | 1 | threats | Tactics, techniques, the kill chain
+riskbasics | Risk basics | 1 | threats | Assets, likelihood, impact, treatment
+hardening | System hardening | 1 | auth linux windows | Patching, secure defaults, CIS Benchmarks, host firewalls, disk encryption
+practice | Practicing safely | 1 | law virt | Capture-the-flag formats, vulnerable labs, what is legal to touch
+
+@ work | Working skills | start | What job postings ask for besides technical skill.
+writing | Clear writing | 1 | | Audience, structure, plain words, evidence
+analysis | Investigative thinking | 1 | | Hypotheses, evidence, bias, base rates
+explain | Explaining risk | 1 | writing | What leaders care about: money, time, safety, trust
+teamwork | Working with other teams | 1 | writing | How IT, engineering, legal, and finance work
+research | Learning and research | 1 | analysis | Primary sources, documentation, reading code and papers
+aitools | Working with AI tools | 1 | analysis | What language models do well and badly, what never to paste in
+oncall | On-call work | 2 | analysis | Shifts, handoffs, escalation, fatigue
+consulting | Working with clients | 2 | explain | Scoping, expectations, confidentiality
+mentoring | Teaching and mentoring | 2 | explain | How people learn, feedback, practice
+projects | Running a project | 2 | teamwork | Scope, milestones, owners, risks
+portfolio | Portfolio and interviews | 1 | research | What hiring teams look for, certifications as signals
+
+@ netsec | Network security | defend | Control what can talk to what.
+firewalls | Firewalls and segmentation | 1 | protocols principles | Stateful and next-generation firewalls, zones, DMZs, egress rules
+vpn | VPNs and remote access | 1 | tls | IPsec, WireGuard, TLS VPNs, jump servers
+dnssec | DNS security | 2 | protocols crypto | Filtering, DNSSEC, encrypted DNS, sinkholes
+nac | Network access control | 2 | auth protocols | 802.1X, RADIUS, device checks, guest access
+routing | Routing security | 2 | tls | BGP, OSPF, route leaks and hijacks, RPKI
+ids | Intrusion detection and prevention | 2 | firewalls threats | Signatures, anomalies, sensor placement, encrypted traffic
+swg | Web gateways and TLS inspection | 2 | firewalls tls | Forward and reverse proxies, URL filtering, decryption
+ddos | DDoS and edge protection | 2 | firewalls routing web | Volumetric, protocol, and application floods, anycast, web application firewalls
+netauto | Network automation | 2 | firewalls apis git | Vendor APIs, Ansible, Terraform, a source of truth
+dcnet | Data center networks | 3 | routing | VXLAN, EVPN, spine and leaf, load balancers
+sase | SASE and zero trust access | 2 | swg vpn iam | ZTNA, secure web gateways, cloud access brokers, SD-WAN
+microseg | Micro-segmentation | 3 | netauto | East-west traffic, workload labels, policy models
+
+@ endpoint | Endpoint security | defend | Protect the laptops, phones, servers, and apps people use.
+mdm | Device management | 1 | hardening | Enrollment, profiles, compliance, Intune, Jamf
+patching | Patch management | 1 | vulns sysadmin | Patch cycles, test rings, emergency fixes
+av | Malware protection | 1 | hardening threats | Signatures, behavior blocking, application allowlisting
+emailsec | Email security | 1 | protocols threats | SPF, DKIM, DMARC, gateways, attachment sandboxes
+linuxsec | Linux security | 2 | hardening | SELinux, AppArmor, seccomp, auditd, eBPF
+macos | macOS security | 2 | mdm | Gatekeeper, notarization, privacy controls, system extensions
+browser | Browser security | 2 | mdm web | Sandboxing, extensions, profiles, policies
+devicetrust | Device trust | 3 | mdm sso | Posture checks, certificates, hardware-bound keys
+edr | Endpoint detection and response | 2 | av attack | Process trees, telemetry, response actions
+winsec | Windows security | 2 | av | Credential Guard, attack surface reduction, application control
+saas | SaaS security | 2 | emailsec sso | OAuth apps, sharing settings, tenant configuration
+
+@ identity | Identity and access | defend | Decide who and what gets in, and prove it.
+iam | Identity and access management | 1 | auth | Directories, joiners, movers and leavers, roles, groups
+ad | Active Directory | 1 | auth protocols windows | Domains, forests, Kerberos, NTLM, LDAPS, Group Policy
+mfa | MFA and passkeys | 2 | iam | One-time codes, push, FIDO2, passkeys, account recovery
+sso | Single sign-on and federation | 2 | iam web | SAML, OAuth 2.0, OpenID Connect, SCIM
+pam | Privileged access | 2 | iam | Admin tiers, vaults, just-in-time access, break-glass accounts
+iga | Identity governance | 2 | iam policy | Access reviews, certification, segregation of duties
+entra | Cloud and hybrid identity | 2 | ad sso | Entra ID, Okta, directory sync, conditional access
+ciam | Customer identity | 2 | sso | Sign-up, social login, account linking, consent
+nhi | Non-human identities | 2 | sso pam secrets | Service accounts, workload identity, API keys, tokens
+authz | Authorization design | 3 | sso | RBAC, ABAC, relationship-based access, policy engines
+itdr | Identity threat detection | 3 | ad sso query | Token theft, MFA fatigue, Kerberoasting, risky sign-ins
+idpaths | Identity attack paths | 3 | ad pam | Nested groups, delegation, graphs of rights
+
+@ soc | Security operations | defend | Watch for attacks and decide what is real.
+logs | Logs and telemetry | 1 | linux windows protocols | Windows events, Sysmon, syslog, auditd, sign-in and cloud logs
+pcap | Packet analysis | 1 | protocols | Captures, filters, streams
+phish | Phishing analysis | 1 | emailsec | Headers, links, attachments, sender tricks
+vulnmgmt | Vulnerability management | 1 | vulns hardening | Inventory, scanners, priorities, deadlines, exceptions
+siem | SIEM | 1 | logs | Collection, parsing, normalizing, correlation, retention
+netdet | Network detection | 2 | pcap ids | NetFlow, Zeek logs, beacons, traffic fingerprints
+surface | Attack surface management | 2 | vulnmgmt recon | Domains, exposed services, shadow IT, leaked credentials
+query | Query languages | 1 | siem sql | KQL, SPL, and SQL: filter, join, summarize
+triage | Alert triage | 1 | siem attack | Severity, context, false positives, escalation
+soar | Response automation | 2 | siem apis | SOAR playbooks, enrichment, approvals, case management
+aisoc | AI in the SOC | 2 | siem aitools | Where models help with triage and where they mislead
+
+@ detect | Detection and hunting | defend | Turn attacker behavior into rules, tests, and hunts.
+detlogic | Detection engineering | 2 | query triage | Detection logic, coverage, false positives, the pyramid of pain
+pipes | Log pipelines and data lakes | 2 | siem cloudbasics | Shippers, schemas, streaming, storage tiers
+sigma | Sigma and YARA | 2 | detlogic regex | Rule syntax, conditions, field mapping
+dac | Detection as code | 2 | detlogic swe | Version control, tests, staged rollout, rollback
+hunt | Threat hunting | 2 | detlogic ctibasics | Hypotheses, baselines, rare events
+emul | Testing detections | 2 | detlogic | Atomic tests, emulation plans, validation
+deception | Deception | 2 | detlogic | Honeypots, canary tokens, decoy accounts
+behav | Behavior analytics | 3 | hunt stats | Baselines, peer groups, anomaly scores
+endtel | Endpoint telemetry | 3 | hunt edr internals | Event tracing, kernel callbacks, eBPF, what agents collect
+
+@ ir | Incident response | defend | Contain attacks, recover, and learn.
+irprocess | Incident response process | 1 | triage | Prepare, detect, contain, recover, learn; roles and severity
+backup | Backups and recovery | 1 | sysadmin riskbasics | 3-2-1 backups, immutable copies, recovery time and point
+contain | Containment and eradication | 2 | irprocess edr | Isolation, credential resets, persistence, timing
+bec | Business email compromise | 2 | irprocess phish entra | Mailbox rules, OAuth grants, invoice fraud
+tabletop | Tabletop exercises | 2 | irprocess | Scenarios, injects, roles
+rca | Root cause and lessons | 2 | irprocess | Timelines, contributing factors, blameless reviews
+ransom | Ransomware response | 2 | contain backup | Affiliates, double extortion, encryption, negotiation
+cloudir | Cloud incident response | 3 | contain cloudlogs cloudiam | Control-plane logs, snapshots, key revocation
+command | Incident command | 3 | contain oncall explain | One commander, clear roles, decision logs
+crisis | Breach communication | 3 | tabletop breachlaw explain | Regulators, customers, insurers, press, deadlines
+
+@ forensics | Digital forensics | defend | Prove what happened from what was left behind.
+evidence | Evidence handling | 1 | law crypto linux windows | Order of volatility, imaging, hashing, chain of custody
+disk | Disks and file systems | 2 | evidence | Partitions, NTFS, ext4, APFS, RAID, deleted data, timestamps
+memory | Memory forensics | 2 | evidence internals | Capture, processes, injected code, handles
+mobfor | Mobile forensics | 2 | evidence phones | Acquisition types, app databases, encryption, backups
+netfor | Network forensics | 2 | evidence netdet | Captures, flow records, proxies, DNS history
+cloudfor | Cloud and SaaS forensics | 3 | evidence cloudlogs | Audit logs, snapshots, retention limits
+testimony | Reports and testimony | 3 | evidence writing | Findings, opinions, certainty, discovery
+winfor | Windows forensics | 2 | disk logs | Registry, prefetch, event logs, shellbags, browser history
+unixfor | Mac and Linux forensics | 2 | disk | Unified logs, launch agents, cron, shell history
+scalefor | Forensics at scale | 3 | memory edr | Remote collection, triage packages, stacking
+
+@ cti | Threat intelligence | defend | Know who attacks, how, and what to do about it.
+ctibasics | Threat intelligence basics | 1 | attack analysis | The intelligence cycle, requirements, indicators, the Diamond Model
+osint | Open-source intelligence | 1 | web law | Search operators, archives, social media, verification
+actors | Tracking threat actors | 2 | ctibasics malbasics | Clusters, naming, motives, attribution and its limits
+infra | Infrastructure tracking | 2 | ctibasics osint tls | Passive DNS, certificates, hosting patterns, pivots
+sharing | Feeds and sharing | 2 | ctibasics apis | STIX and TAXII, MISP, OpenCTI, Traffic Light Protocol
+vulnintel | Vulnerability intelligence | 2 | ctibasics vulns | Exploit maturity, known-exploited lists, vendor advisories
+sat | Structured analysis | 2 | ctibasics | Competing hypotheses, confidence levels, bias
+intelwrite | Intelligence writing | 2 | ctibasics writing | Key judgments first, words of probability, sourcing
+crime | Cybercrime monitoring | 3 | actors osint | Markets, leak sites, stealer logs, access brokers
+strategic | Strategic intelligence | 3 | sat intelwrite | Geopolitics, sectors, trends, regulation
+
+@ malware | Malware and reverse engineering | defend | Take hostile code apart and find out what it does.
+malbasics | Malware behavior | 1 | threats windows | Loaders, stealers, remote access trojans, ransomware, persistence
+mallab | A safe malware lab | 1 | virt | Isolation, snapshots, a fake internet
+re | Reverse engineering | 2 | asm internals | Disassemblers, decompilers, debuggers, data types
+static | Static analysis | 2 | malbasics | Hashes, strings, imports, PE and ELF files, packers
+dynamic | Dynamic analysis | 2 | malbasics mallab | Process, file, registry, and network activity
+scripts | Malicious scripts and documents | 2 | malbasics shell | Macros, PowerShell, JavaScript, layers of obfuscation
+dotnet | .NET, Go, and Rust binaries | 3 | re | Metadata, runtimes, string tables, stripped symbols
+rootkits | Rootkits and bootkits | 3 | re | Drivers, the boot chain, UEFI, hiding techniques
+unpack | Unpacking and anti-analysis | 3 | re dynamic | Packers, virtual machines, anti-debugging, injection
+config | Config extraction | 3 | re static | Encrypted settings, command-and-control protocols
+mobmal | Mobile malware | 3 | static phones | Abused permissions, overlays, spyware
+
+@ data | Data security and privacy | defend | Find sensitive data, protect it, and use it fairly.
+classify | Data discovery and classification | 1 | riskbasics | Sensitive data types, owners, labels, where data hides
+encdata | Protecting stored data | 2 | crypto sql | Encryption at rest, field encryption, tokenization, masking
+privacy | Privacy principles | 1 | law | Minimization, consent, purpose, rights over data
+dlp | Data loss prevention | 2 | classify emailsec | Endpoint, email, web, and cloud controls
+dspm | Cloud data security | 2 | classify cloudsec | Data stores, exposure, access paths, DSPM tools
+holds | Retention and legal holds | 2 | classify | Retention schedules, eDiscovery, defensible deletion
+privlaw | Privacy law | 2 | privacy | GDPR, US state laws, HIPAA, transfers
+priveng | Privacy engineering | 3 | privacy swe | Anonymization, differential privacy, on-device processing
+insider | Insider risk | 2 | dlp query human | Motives, warning signs, leavers, due process
+
+@ fraud | Fraud and online abuse | defend | Stop scams, stolen accounts, bots, and harm to users.
+fraudbasics | How online fraud works | 1 | threats | Account takeover, payment fraud, scams, fake accounts, money mules
+ato | Account takeover | 2 | fraudbasics mfa | Credential stuffing, SIM swaps, session theft
+bots | Bots and automated abuse | 2 | fraudbasics web | Scrapers, residential proxies, challenges, device signals
+payments | Payment fraud | 2 | fraudbasics | Card testing, chargebacks, refunds, authentication
+safety | Trust and safety | 2 | fraudbasics | Harassment, scams, child safety, extremism, policy
+fraudml | Risk scoring | 3 | payments stats | Features, labels, drift, feedback loops
+aml | Money laundering | 3 | payments | Placement, layering, mules, sanctions
+influence | Influence operations | 3 | safety osint | Coordinated accounts, narratives, amplification
+
+@ grc | Governance, risk, and compliance | govern | Set the rules, measure risk, and show they work.
+risk | Risk management | 1 | riskbasics | Registers, appetite, owners, treatment plans
+policy | Policies and controls | 1 | principles writing | Policies, standards, procedures, control types
+frameworks | Security frameworks | 1 | risk policy | NIST CSF 2.0, ISO/IEC 27001, CIS Controls, NIST SP 800-53
+vendor | Third-party risk | 2 | risk | Questionnaires, reports, contracts, concentration
+bcp | Business continuity | 2 | risk backup | Impact analysis, recovery targets, plans, exercises
+quant | Risk quantification | 3 | risk stats | FAIR, ranges, loss events, simulation
+certaudit | SOC 2 and ISO 27001 | 2 | frameworks | Trust criteria, statements of applicability, evidence periods
+sector | Sector rules | 2 | frameworks | PCI DSS, HIPAA, NIS2, DORA, SOX controls
+gov | Government compliance | 3 | frameworks | NIST RMF, FedRAMP, CMMC, authorization to operate
+audit | Auditing controls | 2 | frameworks | Sampling, evidence, independence, findings
+grcauto | Compliance automation | 2 | frameworks apis | Continuous monitoring, OSCAL, integrations
+assurance | Customer assurance | 2 | vendor explain | Security questionnaires, trust centers, contracts
+
+@ legal | Law and investigations | govern | The rules, the deadlines, and the cases.
+crimelaw | Computer crime law | 2 | law | Unauthorized access, wiretapping, jurisdiction
+breachlaw | Breach notification | 2 | privacy | Triggers, deadlines, regulators, privilege
+disclosure | Vulnerability disclosure | 1 | law vulns | Coordinated disclosure, safe harbor, deadlines
+contracts | Security in contracts | 2 | vendor | Liability, audit rights, data terms
+casework | Cybercrime investigation | 2 | crimelaw osint evidence | Warrants, subpoenas, preservation requests, partners
+cyberpolicy | Cyber policy | 3 | crimelaw | Legislation, standards bodies, sanctions, norms
+insurance | Cyber insurance | 2 | contracts | Coverage, exclusions, panel firms, claims
+cryptotrace | Cryptocurrency tracing | 3 | casework blockbasics | Addresses, clustering, mixers, exchanges
+
+@ people | People and physical security | govern | Help people do the safe thing, and protect places.
+human | Human factors | 1 | threats | Attention, habits, persuasion, why people click
+physical | Physical security | 1 | principles | Sites, badges, cameras, guards, visitors, power
+awareness | Security awareness | 1 | human explain | Behavior change, timing, measurement
+personnel | Hiring and leaving | 2 | human iam | Screening, role changes, exits, fake applicants
+atrisk | Protecting people at risk | 2 | human hardening | Targeted spyware, doxxing, stalking, safe devices
+facility | Data center security | 2 | physical | Access logs, cages, media destruction, cooling and power
+phishsim | Phishing exercises | 2 | awareness phish | Templates, difficulty, ethics
+champions | Security champions | 2 | awareness teamwork | Volunteers, training, time
+
+@ arch | Security architecture | govern | Design systems that stay safe when parts of them fail.
+systems | How large systems work | 2 | web cloudbasics | Load balancers, queues, caches, replicas, failure
+trust | Trust boundaries | 2 | systems principles | Data flows, assumptions, what crosses each line
+resil | Resilience by design | 3 | systems bcp | Blast radius, graceful failure, recovery
+review | Security design review | 2 | trust tm | Requirements, patterns, trade-offs
+zt | Zero trust architecture | 3 | trust sase devicetrust | Identity, device, network, app, and data decisions
+patterns | Reference architectures | 3 | trust | Patterns, guardrails, paved roads
+entarch | Enterprise architecture | 3 | trust frameworks | Capabilities, roadmaps, build or buy
+legacy | Legacy systems | 2 | trust | Old platforms, compensating controls, technical debt
+
+@ lead | Leading security | govern | Run teams, money, and decisions.
+teams | Leading a team | 2 | mentoring teamwork | Goals, feedback, delegation, hiring
+metrics | Metrics that matter | 2 | risk stats | Leading and lagging measures, coverage, time to fix
+budget | Budgets and buying | 2 | projects | Business cases, total cost, procurement
+runsoc | Running a SOC | 3 | teams triage soar | Tiers, shifts, tooling, outsourcing
+program | Running a security program | 3 | teams budget frameworks | Portfolio, operating model, roles
+strategy | Security strategy | 3 | metrics budget explain | Business goals, maturity, sequencing
+board | Working with the board | 3 | strategy | Oversight, materiality, duty of care
+mergers | Mergers and acquisitions | 3 | program vendor | Due diligence, inherited risk, integration
+
+@ websec | Web and API security | attack | Break and fix the software people reach through a browser.
+owasp | OWASP Top 10 | 1 | web vulns | The most common web risks and their causes
+burp | Intercepting proxies | 1 | tls web | Requests, responses, sessions, certificates
+injection | Injection | 1 | owasp sql | SQL, command, template, and NoSQL injection
+xss | Cross-site scripting | 2 | owasp js | Reflected, stored, and DOM-based XSS, CSRF, content security policy
+access | Broken access control | 2 | owasp burp auth | Object and function checks, path traversal, tenant separation
+webauth | Login and session flaws | 2 | burp sso | Weak resets, session handling, JWT and OAuth mistakes
+server | Server-side flaws | 2 | injection | SSRF, XXE, deserialization, file upload
+advweb | Advanced web attacks | 3 | injection xss | Request smuggling, cache poisoning, race conditions, prototype pollution
+api | API security | 2 | access apis | REST, GraphQL, gRPC, mass assignment, rate limits
+logic | Business logic flaws | 2 | access | Skipped steps, price and quantity abuse, trust in the client
+bounty | Bug bounty hunting | 2 | access recon writing | Scope, duplicates, impact, triage
+
+@ mobile | Mobile security | attack | Test and protect phones and the apps on them.
+phones | How phones work | 1 | linux web | Android and iOS sandboxes, permissions, signing, app stores
+android | Android app testing | 2 | phones burp | Manifests, intents, storage, Kotlin and native code
+ios | iOS app testing | 2 | phones burp | Entitlements, keychain, URL schemes, Swift
+masvs | Mobile security standards | 2 | phones owasp | OWASP MASVS and its testing guide
+workphones | Phones at work | 2 | phones mdm | Work profiles, app management, lost devices
+mobdev | Secure mobile development | 2 | masvs coding | Storage, certificate pinning, biometrics, updates
+protect | App protections | 3 | android ios | Root checks, obfuscation, attestation
+mobplat | Mobile platform research | 3 | android ios memcorr | Basebands, sandbox escapes, messaging attack surface
+
+@ pentest | Penetration testing | attack | Find the way in before someone else does, with permission.
+recon | Reconnaissance | 1 | osint protocols | Passive and active discovery, WHOIS, certificates, leaked data
+scan | Scanning and enumeration | 1 | protocols linux law | Nmap, services, versions, SMB, SNMP, LDAP
+passwords | Password attacks | 1 | auth law | Hashes, wordlists, rules, spraying, reuse
+method | Scoping and method | 2 | law writing | Rules of engagement, test types, PTES, safety
+exploit | Exploiting known flaws | 2 | scan vulns shell practice | Public exploits, payloads, shells, Metasploit
+report | Writing the report | 2 | method | Severity, evidence, fixes, audiences
+linpriv | Linux privilege escalation | 2 | exploit | SUID, sudo, cron, capabilities, GTFOBins, kernel bugs
+winpriv | Windows privilege escalation | 2 | exploit | Services, tokens, registry, UAC, LOLBAS
+pivot | Pivoting and tunneling | 2 | exploit | SOCKS proxies, port forwards, double hops
+adpen | Active Directory attacks | 2 | exploit passwords ad | Kerberoasting, relay, delegation, certificate services
+
+@ redteam | Red teaming | attack | Play a real attacker to test a whole organization.
+redbasics | How red teams work | 2 | method attack | Objectives, rules, deconfliction, a control group
+soceng | Social engineering | 2 | human recon | Pretexts, phishing, phone calls, in-person entry
+evasion | Defense evasion | 3 | winpriv edr | How antivirus and EDR see you, living off the land
+c2 | Command and control | 3 | redbasics pivot | Frameworks such as Sliver and Mythic, redirectors, profiles
+purple | Purple teaming | 2 | redbasics emul | Shared goals, live feedback, retests
+tlpt | Threat-led testing | 3 | redbasics ctibasics | TIBER-EU, CBEST, DORA testing
+initial | Initial access | 3 | soceng mfa | Phishing, exposed services, stolen sessions, trusted partners
+entry | Physical entry | 3 | soceng physical | Badges, locks, tailgating, authorization letters
+tooling | Offensive tooling | 3 | evasion c go | Windows APIs, loaders, beacon object files
+cloudred | Cloud and identity operations | 3 | initial cloudattack entra | Token theft, consent abuse, paths through cloud tenants
+oplead | Leading operations | 3 | c2 initial report | Phases, decisions, operator logs
+
+@ vr | Vulnerability research | attack | Find bugs nobody knows about, and end whole classes of them.
+memcorr | Memory corruption | 2 | asm vulns | Overflows, use-after-free, type confusion, integer bugs
+srcaudit | Auditing source code | 2 | memcorr codereview | Attack surface, data flow, risky patterns
+fuzz | Fuzzing | 2 | memcorr | Coverage, corpora, harnesses, sanitizers, symbolic execution
+stackx | Stack exploitation | 2 | memcorr | Return-oriented programming, ASLR, DEP, canaries
+patchdiff | Patch diffing | 3 | memcorr re | Binary diffing, root cause, recently fixed bugs
+heapx | Heap exploitation | 3 | stackx | Allocators, grooming, hardened heaps
+kernel | Kernel research | 3 | stackx internals | Drivers, race conditions, kernel defenses
+browserx | Browser research | 3 | fuzz stackx js | JavaScript engines, JIT compilers, sandboxes
+mitig | Exploit mitigations | 3 | stackx | Control-flow integrity, pointer authentication, memory tagging
+hyper | Hypervisor research | 3 | fuzz virt | Virtual devices, hypercalls, guest-to-host escapes
+
+@ appsec | Secure development | build | Help developers ship software that holds up.
+coding | Secure coding | 1 | owasp python | Input validation, output encoding, error handling, safe libraries
+tm | Threat modeling | 2 | threats web | STRIDE, PASTA, data flow diagrams, abuse cases
+codereview | Secure code review | 2 | coding git | Data flow, risky functions, authorization checks
+scanning | Code scanning | 2 | coding swe | Static, dynamic, dependency, and secret scanning
+secrets | Secrets management | 2 | coding auth | Vaults, rotation, delivery at run time
+memsafe | Memory safety | 3 | coding c go | Ownership, bounds checks, unsafe code, migration
+sdlc | Secure development lifecycle | 2 | tm codereview scanning | NIST SSDF, OWASP SAMM, gates, metrics
+paved | Secure defaults | 3 | scanning | Safe frameworks, guardrails, developer experience
+vdp | Running a bug bounty | 2 | codereview disclosure | Scope, triage, payouts, researcher relations
+psirt | Product security response | 3 | codereview disclosure | Intake, severity, fixes, advisories, CVE assignment, VEX
+aicode | Reviewing AI-written code | 2 | codereview aitools | Common mistakes in generated code, invented packages
+
+@ supply | Supply chain and pipelines | build | Trust what you build with and what you ship.
+deps | Open-source dependencies | 1 | git vulns | Lock files, indirect packages, licenses, abandoned projects
+cicd | Pipeline security | 2 | swe secrets | Runners, permissions, untrusted input, build isolation
+sbom | SBOMs | 2 | deps | SPDX, CycloneDX, component data
+malpkg | Malicious packages | 2 | deps malbasics | Typosquatting, account takeovers, install scripts
+signing | Signing and provenance | 2 | cicd | Sigstore, SLSA, attestations, reproducible builds
+scrm | Supply chain risk | 3 | sbom vendor | Supplier tiers, counterfeits, foreign ownership
+oss | Supporting open source | 3 | sbom | Maintainers, funding, governance, scorecards
+updates | Secure updates | 3 | signing | Update frameworks, rollback protection, key compromise
+
+@ eng | Security engineering | build | Build the tools and platforms security teams run on.
+automation | Security automation | 2 | apis shell | Jobs, queues, webhooks, error handling
+isolation | Sandboxing and isolation | 3 | linuxsec internals docker | Virtual machines, containers, seccomp, WebAssembly
+tools | Building security tools | 2 | automation swe | Users, logging, packaging, support
+infraops | Running security infrastructure | 2 | automation cloudbasics sysadmin | Availability, upgrades, cost, access
+pac | Policy as code | 2 | automation iac | OPA, guardrails, exceptions
+datasci | Security data science | 3 | automation stats | Features, labels, evaluation, drift
+secagents | AI agents for security work | 3 | tools ml | Tool use, evaluation, permissions, human review
+reliab | Reliability | 2 | infraops | Service levels, alerts, error budgets
+
+@ cloud | Cloud security | build | Secure what runs on someone else's computers.
+cloudsec | Cloud security basics | 1 | cloudbasics principles | Who secures what, accounts, default settings
+cloudiam | Cloud IAM | 2 | cloudsec iam | Policies, roles, trust, conditions, permission boundaries
+cloudnet | Cloud networks | 2 | cloudsec firewalls | Virtual networks, security groups, private endpoints, egress
+posture | Posture and guardrails | 2 | cloudsec hardening | Misconfigurations, CSPM, CNAPP, organization policies
+iac | Infrastructure as code | 2 | cloudsec git | Terraform, state, modules, drift
+cloudlogs | Cloud logging and detection | 2 | cloudsec logs | CloudTrail, activity logs, GuardDuty, flow logs
+provider | One provider in depth | 2 | cloudsec | The security services of AWS, Azure, or Google Cloud
+landing | Multi-account design | 3 | cloudiam iac | Organizations, landing zones, shared services
+cloudattack | Cloud attack paths | 3 | cloudiam posture exploit | Role chaining, metadata services, exposed keys
+serverless | Serverless security | 3 | cloudiam api | Functions, events, permissions
+
+@ k8s | Containers and Kubernetes | build | Run many workloads on shared machines, safely.
+docker | Containers | 1 | virt | Images, layers, registries, namespaces, cgroups
+images | Image security | 2 | docker deps | Base images, scanning, minimal images, signing
+kube | Kubernetes basics | 2 | docker | Pods, deployments, services, the control plane
+escape | Container escapes | 3 | docker internals linpriv | Privileged containers, host mounts, kernel bugs
+kuberbac | Cluster access control | 2 | kube iam | RBAC, service accounts, admission control
+kubenet | Cluster networking | 3 | kube firewalls | Network policies, ingress, service mesh, mutual TLS
+runtime | Runtime security | 3 | kube linuxsec | seccomp, AppArmor, eBPF, Falco
+kubeops | Secure cluster operations | 3 | kube iac | GitOps, upgrades, secrets, shared clusters
+
+@ cryptography | Cryptography | build | Protect data with math, and use it without mistakes.
+appcrypto | Using cryptography correctly | 2 | tls python | Authenticated encryption, nonces, key derivation, good libraries
+pki | Certificates at scale | 2 | tls | Private authorities, revocation, short lifetimes, ACME
+math | The math behind it | 2 | crypto | Modular arithmetic, finite fields, elliptic curves, lattices
+keys | Key management | 2 | appcrypto | KMS, HSMs, envelope encryption, rotation, key ceremonies
+cryptoatk | Attacking cryptography | 3 | appcrypto math | Padding oracles, nonce reuse, weak randomness, timing
+protodes | Protocol design | 3 | appcrypto math | Key agreement, forward secrecy, replay, state
+pets | Privacy-preserving computation | 3 | math | Zero-knowledge proofs, multiparty and homomorphic computation
+pqc | Post-quantum migration | 3 | keys pki | ML-KEM, ML-DSA, SLH-DSA, hybrid modes, deadlines
+cryptoimpl | Implementing cryptography | 3 | cryptoatk c | Constant-time code, test vectors, FIPS 140-3
+formal | Formal verification | 3 | protodes | Models, proofs, ProVerif, Tamarin, TLA+
+
+@ web3 | Blockchain security | build | Protect money that moves by code.
+blockbasics | How blockchains work | 1 | crypto | Transactions, consensus, wallets, smart contracts
+wallets | Wallets and custody | 2 | blockbasics | Seed phrases, hardware wallets, shared signing
+solidity | Smart contract security | 2 | blockbasics coding | Solidity, reentrancy, access control, upgrades
+defi | DeFi attacks | 3 | solidity | Price oracles, flash loans, governance
+bridges | Bridges and layer 2 | 3 | solidity | Validators, proofs, trust assumptions
+onchain | On-chain monitoring | 3 | solidity logs | Events, pending transactions, pausing
+
+@ ai | AI security | build | Secure AI systems, and the work they do.
+ml | How AI models work | 1 | python | Training, inference, tokens, embeddings, retrieval, agents
+llmapp | LLM application security | 2 | ml owasp | OWASP Top 10 for LLM applications, data leakage, unsafe output handling
+promptinj | Prompt injection | 2 | ml web | Direct and indirect injection, jailbreaks, hidden instructions
+advml | Attacks on models | 3 | ml stats | Evasion, poisoning, extraction, membership inference, MITRE ATLAS
+aigov | AI governance | 2 | ml frameworks | NIST AI RMF, ISO/IEC 42001, EU AI Act, inventories
+aiinfra | Protecting AI infrastructure | 3 | ml kube cloudiam | Model weights, GPU clusters, notebooks, secrets
+rag | Retrieval and data access | 2 | llmapp | Vector stores, permissions, poisoning, tenant separation
+guard | Guardrails and monitoring | 2 | llmapp logs | Input and output checks, policies, abuse signals
+agents | Securing AI agents | 3 | promptinj nhi | Tool permissions, MCP servers, tool poisoning, memory, approvals
+airt | AI red teaming | 3 | promptinj method | Goals, harms, test sets, automation
+aisupply | Model supply chain | 3 | llmapp sbom | Model files, datasets, provenance, licenses
+
+@ hw | Hardware and embedded | devices | Security below the operating system.
+electronics | Electronics basics | 1 | computers | Voltage, signals, components, datasheets, soldering
+embedded | Embedded systems | 2 | electronics c | Microcontrollers, real-time systems, memory maps, buses
+ports | Hardware interfaces | 2 | electronics linux | UART, SPI, I2C, JTAG, debug locks
+chips | Chips and FPGAs | 3 | electronics | Logic design, hardware description languages, hardware trojans
+iot | Connected devices | 2 | embedded web | MQTT, Zigbee, companion apps, cloud back ends
+firmware | Firmware analysis | 3 | embedded re | Extraction, file systems, emulation, update formats
+secboot | Secure boot and roots of trust | 3 | embedded keys | Boot chains, signing, anti-rollback, TPMs, attestation
+tee | Confidential computing | 3 | embedded appcrypto | TrustZone, SEV, TDX, enclaves, attestation
+provision | Device identity | 3 | embedded pki | Keys set at manufacture, certificates, transfer, end of life
+sidechan | Side channels and glitching | 3 | ports cryptoatk | Power, timing, and electromagnetic leaks, fault injection
+
+@ ot | Industrial systems | devices | Keep plants, power, and water running safely.
+icsbasics | How industrial systems work | 1 | net | PLCs, SCADA, operator screens, sensors, safety systems
+zones | Industrial network design | 2 | icsbasics firewalls | The Purdue model, zones and conduits, one-way gateways
+otproto | Industrial protocols | 2 | icsbasics pcap | Modbus, DNP3, OPC UA, EtherNet/IP, IEC 61850
+otassets | Asset discovery and monitoring | 2 | icsbasics netdet | Passive discovery, Dragos, Claroty, Nozomi
+otstd | Industrial standards | 2 | icsbasics frameworks | IEC 62443, NIST SP 800-82, NERC CIP
+otaccess | Vendor and remote access | 2 | zones pam | Jump hosts, approvals, recording, shared accounts
+otthreat | Attacks on industry | 2 | otproto attack | Stuxnet, Industroyer, TRITON, ATT&CK for ICS
+ottest | Testing industrial systems | 3 | otproto exploit | What breaks, lab replicas, vendor rules
+otir | Industrial incident response | 3 | otassets irprocess | Safety first, manual operation, safe shutdown
+procsafe | Safety and security together | 3 | otstd | Hazard studies, safety levels, shared failures
+
+@ radio | Radio and telecom | devices | Everything that travels through the air.
+rf | Radio basics | 1 | computers | Frequency, power, modulation, antennas, spectrum rules
+wifi | Wi-Fi security | 1 | net crypto | WPA2, WPA3, enterprise login, rogue access points
+bt | Bluetooth and short-range radio | 2 | rf protocols | Bluetooth Low Energy, Zigbee, NFC, RFID, ultra-wideband
+sdr | Software-defined radio | 2 | rf python | Sampling, filters, GNU Radio
+cell | Mobile networks | 3 | rf protocols | SIMs, base stations, 4G and 5G cores, roaming, SS7
+wifiatk | Wireless testing | 2 | wifi passwords | Handshakes, evil twins, deauthentication, WPS
+gnss | Positioning and timing | 3 | sdr | GPS signals, jamming, spoofing, backup clocks
+emis | Emissions and hidden devices | 3 | sdr physical | Unintended signals, shielding, concealed transmitters
+
+@ products | Connected products | devices | Vehicles, medical devices, and other machines people rely on.
+prodsec | Security for physical products | 2 | tm embedded | Long lifetimes, field updates, recalls, safety
+buildings | Buildings and energy | 3 | icsbasics iot | Building controls, smart meters, solar and batteries
+auto | Vehicles | 3 | prodsec ports | CAN bus, keyless entry, charging, ISO/SAE 21434, UN R155
+medical | Medical devices | 3 | prodsec | FDA guidance, patient safety, hospital networks
+robots | Drones and robots | 3 | prodsec sdr | Control links, autopilots, sensors
+space | Space systems | 3 | prodsec sdr secboot | Ground stations, links, on-board computers
+transport | Ships and aircraft | 3 | prodsec icsbasics | Navigation, avionics networks, certification
+prodregs | Product regulation | 3 | prodsec sector | EU Cyber Resilience Act, labels, support periods

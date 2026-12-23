@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Cybersecurity skill tree</title>
+<meta name="description" content="A free cybersecurity roadmap: the topics, how they join, and a step-by-step plan for 32 jobs, with the link to start each topic, what it costs and how long it takes.">
+<meta property="og:title" content="Cybersecurity skill tree">
+<meta property="og:description" content="What to learn in cybersecurity, in what order, with free and paid links, prices and times.">
+<meta name="theme-color" content="#111">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div>
+      <h1>Cybersecurity skill tree</h1>
+      <p><span id="count">Every topic</span>, and how they join. Open a topic to see which link to start with, what it costs and how long it takes. Pick a job to get a step-by-step plan. <span id="total"></span></p>
+    </div>
+    <div class="tools">
+      <div class="find">
+        <label for="q">Find a topic or a link</label>
+        <input id="q" type="search" placeholder="Kerberos, GDPR" autocomplete="off" aria-controls="hits">
+        <div id="hits" hidden></div>
+      </div>
+      <div>
+        <label for="job">Get the plan for a job</label>
+        <select id="job"><option value="">Choose a job</option></select>
+      </div>
+      <div>
+        <label for="cert">See what an exam covers</label>
+        <select id="cert"><option value="">Choose a certification</option></select>
+      </div>
+    </div>
+  </div>
+</header>
+
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs><marker id="tip" viewBox="0 0 7 8" refX="7" refY="4" markerWidth="7" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L7 4L0 8Z" fill="var(--line)"/></marker><marker id="tiphot" viewBox="0 0 9 10" refX="9" refY="5" markerWidth="9" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L9 5L0 10Z" fill="var(--ink)"/></marker></defs></svg>
+
+<main>
+  <section id="plan" aria-labelledby="plan-name" hidden><div class="wrap">
+    <h2 id="plan-name"></h2>
+    <p id="plan-size"></p>
+    <div class="road"><i id="road"></i></div>
+    <p id="left" aria-live="polite"></p>
+    <p class="acts"><button class="text" type="button" id="see">See the route on the map</button> <button class="text" type="button" id="exams" hidden>See the certifications</button> <button class="text" type="button" id="shut">Close the plan</button></p>
+    <div id="steps"></div>
+    <div id="certs"></div>
+    <p id="kept"></p>
+  </div></section>
+
+  <section id="map" aria-label="How the areas join"><div class="wrap"><div id="field">
+    <svg class="wires" aria-hidden="true"><g class="rest"></g><g class="back"></g><g class="case"></g><g class="core"></g><g class="hot"></g></svg>
+    <div class="start"><div class="head"><h2>Start here</h2><p class="key" aria-hidden="true"><span><i class="v1"></i>Starts with basic topics</span><span><i class="v2"></i>Starts with intermediate topics</span></p></div><div id="g-start"><p id="wait">Loading the topics…</p></div></div>
+    <div class="sides">
+      <div id="s-left"><h2>Defend</h2><div id="g-defend"></div><h2>Govern</h2><div id="g-govern"></div></div>
+      <div id="s-right"><h2>Attack</h2><div id="g-attack"></div><h2>Build</h2><div id="g-build"></div><h2>Devices</h2><div id="g-devices"></div></div>
+    </div>
+  </div></div></section>
+
+  <div id="bar" hidden><div class="wrap">
+    <button class="text" type="button" id="top">Whole map</button>
+    <button class="text" type="button" id="prev">Previous</button>
+    <button class="text" type="button" id="next">Next</button>
+    <button class="text far" type="button" id="every" aria-pressed="false">Show every area</button>
+  </div></div>
+  <div id="areas"></div>
+  <div id="dock" aria-live="polite" hidden></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <details id="all"><summary>Every topic and link as a list</summary><div id="list"></div></details>
+    <p>Prices and times were read from each site or estimated (~), so check before you pay. <span id="source">This roadmap is open source.</span></p>
+  </div>
+</footer>
+<noscript><p class="wrap">The map needs JavaScript. The same links are in plain files in the links folder of this project.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>

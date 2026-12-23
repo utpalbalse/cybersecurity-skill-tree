@@ -1,0 +1,359 @@
+# Certifications, and the topics that each exam covers. The menu on the page has the same order as this file:
+# the most popular first, by how many job ads name it and how often people search for it (tools/demand.txt says how).
+#   @id | name | who runs it | link | price of the exam | study time | what keeping it costs per year | experience it asks for
+#   The lines below it list topic ids. A topic is there when the exam's own outline names it.
+#   Round brackets hold a detail that the page shows in smaller type. Square brackets after a name hold a note about it.
+#   Study time is the provider's own figure, or an estimate from people who passed.
+# Checked on the providers' own pages in December 2026, except the prices of CAMS, Fortinet NSE 4, CPTS and CDSA,
+# and what keeping CREST CRT, the Splunk exam and TOGAF costs. Those come from other sites.
+
+@cissp | CISSP | ISC2 | https://www.isc2.org/certifications/cissp | $749 | 100–300 h | $135 | 5 years
+principles law strategy frameworks breachlaw crimelaw privlaw privacy contracts sector policy bcp personnel vendor threats riskbasics risk quant insurance
+metrics tm scrm sbom awareness phishsim champions classify holds encdata dlp legacy zt sase resil secboot virt icsbasics cloudsec cloudbasics
+systems iot docker serverless embedded apis crypto keys pki pqc cryptoatk sidechan physical facility review
+net protocols tls vpn ddos firewalls microseg ids wifi bt cell cloudnet dcnet nac
+iam auth mfa sso pam iga authz nhi entra audit vulnmgmt logs codereview scanning method emul backup disclosure
+evidence siem hunt ctibasics sharing behav hardening sysadmin patching av deception isolation irprocess contain rca tabletop insider aisoc
+sdlc cicd deps coding api aigov advml
+
+@ccna | CCNA | Cisco | https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html | $300 | 150–250 h | No fee (training credits instead) | None
+net protocols routing wifi firewalls vpn nac auth netauto apis virt cloudbasics hardening
+
+@security-plus | Security+ | CompTIA | https://www.comptia.org/en-us/certifications/security/v8/ | $439 | 35–60 h | $50 | None (2 years advised)
+principles auth zt policy sysadmin legacy crypto tls pki keys encdata vulns sharing ctibasics actors insider threats phish human physical
+vendor scrm iot icsbasics bt wifi hardening secrets virt surface llmapp cloudsec malbasics ddos dnssec passwords owasp promptinj advml
+cloudbasics serverless iac firewalls vpn sase nac nhi classify privacy holds dlp resil backup bcp isolation deception siem mdm ids swg edr av
+scanning coding signing emailsec linuxsec vulnmgmt posture codereview vdp disclosure logs triage netdet pcap iam sso mfa pam authz iga
+automation soar irprocess tabletop hunt evidence contain rca frameworks riskbasics risk quant contracts privlaw audit attack method
+awareness phishsim bec
+
+@cisa | CISA | ISACA | https://www.isaca.org/credentialing/cisa | $760 (members pay $575, and applying costs $50) | 80–250 h | $85 (members pay $45) | 5 years
+audit certaudit riskbasics risk policy frameworks entarch strategy privacy classify vendor metrics sector projects budget sdlc
+computers sysadmin patching logs sql resil backup bcp irprocess
+physical facility iam auth firewalls av dlp encdata crypto pki cloudsec virt mdm wifi iot awareness threats vulnmgmt siem evidence
+
+@cism | CISM | ISACA | https://www.isaca.org/credentialing/cism | $760 (members pay $575, and applying costs $50) | 80–150 h | $85 (members pay $45) | 5 years
+program strategy board policy frameworks law entarch explain budget metrics teams riskbasics risk quant threats vulns vendor contracts classify awareness
+audit sector irprocess tabletop command contain rca bcp backup resil crisis breachlaw
+
+@ceh | CEH | EC-Council | https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/ | From $1,699 (with the online course) | 80–150 h | $80 | 2 years (or the official course)
+law threats attack recon osint scan vulns passwords exploit winpriv malbasics pcap soceng ddos webauth ids firewalls deception owasp injection xss server api
+wifi wifiatk phones iot icsbasics cloudsec docker serverless crypto pki
+
+@oscp | OSCP | OffSec | https://www.offsec.com/courses/pen-200/ | $1,749 (the course and exam, sold together) | 321 h (the course) | Nothing | None
+practice method report recon scan vulns owasp injection xss server access exploit passwords evasion winpriv linpriv pivot ad adpen cloudattack
+
+@cc | Certified in Cybersecurity [CC for short] | ISC2 | https://www.isc2.org/certifications/cc | $199 | 15–40 h | $50 | None
+principles auth privacy riskbasics risk law policy frameworks physical bcp backup awareness human threats metrics iam
+iga authz net vpn firewalls wifi bt icsbasics iot embedded microseg zt cloudbasics cloudsec classify encdata crypto pqc
+logs triage actors ctibasics attack irprocess tabletop purple scanning vulnmgmt tm aigov
+
+@cfe | CFE | ACFE | https://www.acfe.com/cfe-credential/how-to-earn-your-cfe-credential | $480 (and you need to be a member) | 60–120 h | The membership (its price depends on your country) | 2 years
+fraudbasics payments aml law crimelaw casework evidence testimony riskbasics risk
+
+@ccsp | CCSP | ISC2 | https://www.isc2.org/certifications/ccsp | $599 | 80–200 h | $135 | 5 years (or a CISSP)
+cloudbasics cloudsec virt docker kube serverless threats crypto keys iam auth holds cloudnet patching hardening bcp backup patterns aigov soar
+dspm classify encdata dlp secrets pki priveng logs cloudlogs evidence facility physical riskbasics risk cloudiam audit resil
+owasp api llmapp sdlc tm coding scanning cicd deps scrm ddos isolation sso mfa sase
+vpn protocols firewalls ids deception dnssec tls vulnmgmt sysadmin frameworks cloudfor siem ctibasics irprocess
+privlaw privacy certaudit policy sector vendor contracts
+
+@aws-security | AWS Certified Security – Specialty | Amazon | https://aws.amazon.com/certification/certified-security-specialty/ | $300 | 80–200 h | $100 (by passing it again) | None (3 to 5 years advised)
+cloudlogs logs siem pipes posture query cloudir irprocess tabletop automation soar contain evidence rca cloudfor
+ddos owasp docker images vulnmgmt patching scanning cicd llmapp guard cloudnet firewalls vpn hardening
+cloudiam iam auth mfa sso ciam nhi authz principles crypto tls encdata keys pki secrets holds backup
+landing cloudsec cloudbasics iac pac audit provider patterns serverless
+
+@crisc | CRISC | ISACA | https://www.isaca.org/credentialing/crisc | $760 (members pay $575, and applying costs $50) | 80–150 h | $85 (members pay $45) | 3 years
+riskbasics risk quant strategy policy frameworks entarch vendor metrics explain threats vulns bcp backup resil sdlc projects awareness privacy law audit classify sector
+
+@aws-architect | AWS Certified Solutions Architect | Amazon | https://aws.amazon.com/certification/certified-solutions-architect-associate/ | $150 (the associate exam) | 60–120 h | $50 (by passing it again) | None
+cloudbasics cloudiam cloudnet cloudsec provider landing systems resil serverless docker encdata keys secrets backup net sql
+
+@cka | CKA | Linux Foundation | https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/ | $445 | 60–120 h | ~$223 (by passing it again) | None
+linux shell net docker kube kuberbac kubenet kubeops
+
+@sc-900 | SC-900 | Microsoft | https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/ | $99 | 15–30 h | Nothing | None
+principles crypto zt frameworks auth authz ad iam sso entra nhi mfa iga pam itdr ddos firewalls cloudnet keys secrets
+cloudsec posture siem soar edr emailsec saas vulnmgmt ctibasics privacy assurance grcauto classify dlp holds insider audit
+
+@gcih | GCIH | GIAC | https://www.giac.org/certifications/certified-incident-handler-gcih/ | $999 (the SANS course is $8,780 more) | ~90 h (38 of them in the course) | $125 | None
+irprocess contain evidence passwords endtel netdet pcap logs pivot access injection api owasp promptinj malbasics static dynamic scan exploit
+cloudsec cloudiam secrets protocols threats attack
+
+@md-102 | MD-102 | Microsoft | https://learn.microsoft.com/en-us/credentials/certifications/modern-desktop/ | $165 | 40–80 h | Nothing (a free online test instead) | None
+windows shell query auth iam entra mfa pam devicetrust mdm workphones macos patching winsec hardening av edr firewalls
+encdata pki vpn automation triage
+
+@iso-auditor | ISO 27001 Lead Auditor | Advisera and others | https://advisera.com/training/iso-27001-lead-auditor-course/ | $1,997 at Advisera (its course alone is free) | ~40 h (the course) | Nothing | None
+frameworks certaudit policy riskbasics risk audit metrics writing explain
+
+@aigp | AIGP | IAPP | https://iapp.org/certify/aigp | $799 | 40–80 h | $125 (one fee for all of them) | None
+ml llmapp aigov law privacy privlaw policy frameworks riskbasics risk vendor
+
+@togaf | TOGAF | The Open Group | https://www.opengroup.org/certifications/togaf-certification-portfolio | $610 (both parts in one exam) | 40–80 h | Nothing | None
+entarch systems patterns strategy projects
+
+@cipp | CIPP | IAPP | https://iapp.org/certify/cipp | $550 (one exam per region, such as CIPP/E or CIPP/US) | 30–80 h | $125 (one fee for all of them) | None
+law privacy privlaw breachlaw contracts vendor holds sector
+
+@cams | CAMS | ACAMS | https://www.acams.org/en/certifications/cams-certification | $2,095 (with the course; $1,595 in the public sector) | 60–120 h | ~$380 (membership and renewal) | 40 credits (from work, study or training)
+aml payments fraudbasics crimelaw riskbasics risk policy cryptotrace
+
+@iso-implementer | ISO 27001 Lead Implementer | Advisera and others | https://advisera.com/training/iso-27001-lead-implementer-course/ | $1,997 at Advisera (its course alone is free) | ~40 h (the course) | Nothing | None
+frameworks certaudit policy riskbasics risk audit metrics classify awareness vendor irprocess bcp projects program
+
+@network-plus | Network+ | CompTIA | https://www.comptia.org/en-us/certifications/network/ | $399 | 35–60 h | $50 | None (9 to 12 months advised)
+net protocols routing wifi cell firewalls ids swg vpn nac ddos sase netauto iac dcnet cloudbasics cloudnet virt pcap
+logs siem deception crypto pki auth iam mfa sso physical principles threats sector patching hardening backup bcp
+icsbasics iot zt
+
+@ccnp-security | CCNP Security | Cisco | https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccnp-security/index.html | $700 (two exams) | 200–400 h | No fee (training credits instead) | None (3 to 5 years advised)
+threats crypto pki tls firewalls vpn nac ids swg sase dnssec microseg zt emailsec edr mfa cloudnet cloudsec netauto apis python netdet logs
+
+@cysa-plus | CySA+ | CompTIA | https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v4/ | $439 | 35–60 h | $50 | None (about 4 years advised)
+logs hardening windows linux cloudbasics virt docker apis mdm edr sase firewalls iam pam auth secrets crypto dlp icsbasics
+netdet endtel malbasics threats cloudlogs phish itdr emailsec bec pcap ids siem sharing dynamic static sigma regex python shell behav
+actors insider detlogic attack ctibasics osint tm deception soar automation triage aisoc aigov
+vulnmgmt surface frameworks scan recon burp posture scanning emul vulns vulnintel patching coding riskbasics risk policy sdlc scrm deps sbom
+irprocess contain tabletop evidence holds rca metrics explain crisis
+
+@gcfa | GCFA | GIAC | https://www.giac.org/certifications/certified-forensic-analyst-gcfa/ | $999 (the SANS course is $8,780 more) | ~90 h (36 of them in the course) | $125 | None
+windows internals attack malbasics logs endtel hunt actors irprocess evidence disk memory winfor scalefor
+
+@cipm | CIPM | IAPP | https://iapp.org/certify/cipm | $550 | 30–60 h | $125 (one fee for all of them) | None
+program policy privacy privlaw priveng classify holds vendor contracts metrics awareness audit riskbasics risk irprocess breachlaw
+
+@oswe | OSWE | OffSec | https://www.offsec.com/courses/web-300/ | $1,749 (the course and exam, sold together) | 105 h (the course) | Nothing | None (web testing advised)
+web js python burp srcaudit codereview injection xss webauth access server advweb
+
+@gcia | GCIA | GIAC | https://www.giac.org/certifications/certified-intrusion-analyst-gcia/ | $999 (the SANS course is $8,780 more) | ~100 h (46 of them in the course) | $125 | None
+net protocols web tls pcap ids netdet netfor logs python
+
+@securityx | SecurityX | CompTIA | https://www.comptia.org/en-us/certifications/securityx/ | $544 | 40–80 h | $50 | None (10 years in IT advised)
+policy frameworks program awareness phishsim grcauto classify risk riskbasics quant vendor tm attack surface review
+trust sector privlaw resil bcp cloudsec cloudiam saas cicd iac docker kube serverless api dlp encdata keys pki crypto
+pqc pets signing blockbasics principles threats firewalls vpn microseg sase nac zt ids dnssec emailsec iam auth authz
+mfa sso pam secrets nhi hardening linuxsec av edr mdm browser isolation secboot firmware icsbasics iot embedded legacy
+automation shell python patching soar vulnmgmt vulns coding scanning deps sbom scrm injection xss aigov advml promptinj
+siem logs behav triage hunt deception ctibasics osint sharing sigma malbasics dynamic re irprocess evidence rca
+
+@csslp | CSSLP | ISC2 | https://www.isc2.org/certifications/csslp | $599 | 80–150 h | $135 | 4 years
+principles coding sdlc tm trust patterns review owasp injection xss access webauth api codereview scanning secrets memsafe crypto tls auth authz
+privacy classify encdata deps sbom scrm signing cicd iac docker isolation embedded updates vdp psirt disclosure policy riskbasics risk logs patching
+
+@ejpt | eJPT | INE | https://ine.com/security/certifications/ejpt-certification | $299 (with 3 months of the course) | 60–150 h | ~$33 | None
+net protocols linux windows method osint recon scan vulns exploit passwords pivot owasp
+
+@ccna-cybersecurity | CCNA Cybersecurity [ads still say CyberOps, its old name] | Cisco | https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/index.html | $300 | 80–150 h | No fee (training credits instead) | None
+principles riskbasics threats vulns auth crypto pki tls net protocols windows linux regex virt docker cloudsec firewalls
+ids swg emailsec av endtel logs siem soar netdet pcap triage behav surface injection xss ddos soceng c2 ransom evasion
+malbasics dynamic ctibasics actors hunt tm sdlc evidence disk mdm patching vulnmgmt irprocess contain rca classify metrics
+
+@cks | CKS | Linux Foundation | https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/ | $445 | 60–100 h | ~$223 (by passing it again) | A CKA
+linux linuxsec hardening docker images escape kube kuberbac kubenet kubeops runtime isolation secrets tls deps sbom signing scanning logs
+
+@gpen | GPEN | GIAC | https://www.giac.org/certifications/penetration-tester-gpen/ | $999 (the SANS course is $8,780 more) | ~90 h (36 of them in the course) | $125 | None
+method recon scan vulns passwords exploit c2 winpriv pivot ad adpen entra idpaths sso
+
+@cpts | CPTS | Hack The Box | https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist | $490 (a year of the course, with the exam) | 300–400 h | Nothing | None
+practice method recon scan vulns exploit passwords burp owasp injection xss server access webauth linpriv winpriv pivot ad adpen report
+
+@gwapt | GWAPT | GIAC | https://www.giac.org/certifications/web-application-penetration-tester-gwapt/ | $999 (the SANS course is $8,780 more) | ~90 h (36 of them in the course) | $125 | None
+web js sql python recon burp owasp injection xss webauth access server method
+
+@sc-200 | SC-200 | Microsoft | https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/ | $165 | 40–80 h | Nothing (a free online test instead) | None
+logs siem query pipes triage detlogic hunt soar edr emailsec saas itdr cloudlogs posture contain attack aisoc
+
+@sc-500 | SC-500 [ads still say AZ-500, the exam that it replaced] | Microsoft | https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/ | $165 | 60–100 h | Nothing (a free online test instead) | None
+entra pam cloudiam secrets keys pac policy posture cloudsec cloudnet firewalls sql encdata docker kube images serverless api aiinfra llmapp virt patching edr
+cloudlogs siem landing provider
+
+@crto | CRTO | Zero-Point Security | https://www.zeropointsecurity.co.uk/course/red-team-ops | £399 (the course and every exam attempt) | 40–80 h | Nothing | None
+redbasics initial c2 evasion passwords winpriv pivot ad adpen
+
+@sc-300 | SC-300 | Microsoft | https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/ | $165 | 40–80 h | Nothing (a free online test instead) | None
+auth iam ad entra mfa sso iga pam nhi authz sase saas logs itdr zt
+
+@ccie-security | CCIE Security | Cisco | https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccie-security/index.html | $2,000 (an exam and an 8-hour lab) | 800–1,500 h | No fee (training credits instead) | None (5 to 7 years advised)
+crypto pki tls firewalls vpn nac ids swg sase dnssec microseg zt emailsec edr mfa wifi routing dcnet cloudnet netauto apis python netdet logs siem
+
+@osep | OSEP | OffSec | https://www.offsec.com/courses/pen-300/ | $1,749 (the course and exam, sold together) | 671 h (the course) | Nothing | None (an OSCP advised)
+windows linux ad internals initial evasion tooling c2 passwords winpriv linpriv pivot adpen
+
+@pnpt | PNPT | TCM Security | https://certifications.tcm-sec.com/pnpt/ | $499 (with the course and a second attempt) | 100–200 h (45 of them in the course) | Nothing | None
+practice method osint recon scan exploit passwords linpriv winpriv pivot ad adpen report explain
+
+@gsec | GSEC | GIAC | https://www.giac.org/certifications/security-essentials-gsec/ | $999 (the SANS course is $8,780 more) | ~100 h (46 of them in the course) | $125 | None
+principles auth passwords crypto tls pki net protocols vpn wifi firewalls ids edr av logs siem windows winsec ad patching shell linux linuxsec hardening
+macos mdm dlp docker virt cloudbasics cloudsec web owasp vulns vulnmgmt recon scan malbasics frameworks attack irprocess
+
+@sscp | SSCP | ISC2 | https://www.isc2.org/certifications/sscp | $249 | 50–100 h | $135 | 1 year
+principles law policy audit hardening patching physical awareness phishsim auth mfa sso devicetrust pki iam iga authz
+pam zt apis riskbasics risk frameworks tm attack threats sharing ctibasics vulns vulnmgmt scan vendor privlaw logs
+siem metrics triage irprocess contain rca evidence tabletop bcp backup crypto keys tls encdata net protocols firewalls
+microseg vpn ids nac ddos wifi bt cell iot malbasics av edr mdm virt docker cloudbasics cloudsec
+
+@gcfe | GCFE | GIAC | https://www.giac.org/certifications/certified-forensic-examiner-gcfe/ | $999 (the SANS course is $8,780 more) | ~90 h (36 of them in the course) | $125 | None
+windows logs evidence disk winfor emailsec cloudfor
+
+@palo-alto | Palo Alto NGFW Engineer [ads still say PCNSE, its old exam] | Palo Alto Networks | https://www.paloaltonetworks.com/services/education/palo-alto-networks-ngfw-engineer | $250 | 60–120 h | $125 (by passing it again) | None
+firewalls ids swg tls dnssec vpn routing sso netauto apis virt cloudnet logs
+
+@grem | GREM | GIAC | https://www.giac.org/certifications/reverse-engineering-malware-grem/ | $999 (the SANS course is $8,780 more) | ~90 h (36 of them in the course) | $125 | None
+windows internals c asm malbasics mallab re static dynamic scripts dotnet unpack config
+
+@gxpn | GXPN | GIAC | https://www.giac.org/certifications/exploit-researcher-advanced-penetration-tester-gxpn/ | $999 (the SANS course is $8,780 more) | ~100 h (46 of them in the course) | $125 | None
+python c asm internals protocols routing nac cryptoatk memcorr stackx mitig fuzz srcaudit evasion linpriv winpriv exploit
+
+@btl1 | BTL1 | Centri (once Security Blue Team) | https://www.centri.org/certifications/blue-team-level-1 | £399 (the course and exam) | 40–50 h | Nothing | None
+writing threats attack phish ctibasics evidence disk memory winfor siem query logs triage pcap irprocess contain
+
+@cipt | CIPT | IAPP | https://iapp.org/certify/cipt | $550 | 30–60 h | $125 (one fee for all of them) | None
+privacy priveng pets classify holds encdata crypto auth iam dlp sdlc tm ml aigov apis
+
+@okta | Okta Certified Professional | Okta | https://www.okta.com/services/certification/ | $250 | 40–80 h | $50 | None
+auth iam ad mfa sso iga saas zt
+
+@gnfa | GNFA | GIAC | https://www.giac.org/certifications/network-forensic-analyst-gnfa/ | $999 (the SANS course is $8,780 more) | ~90 h (36 of them in the course) | $125 | None
+net protocols crypto tls wifi swg logs pcap netdet netfor
+
+@google-security | Google Professional Cloud Security Engineer | Google | https://cloud.google.com/learn/certification/cloud-security-engineer | $200 | 60–120 h | $100 (by passing it again) | None (3 years advised)
+cloudbasics cloudsec cloudiam iam sso nhi cloudnet firewalls microseg encdata keys dlp secrets images cicd landing pac posture cloudlogs vulnmgmt docker kube
+sector aiinfra provider
+
+@ccsk | CCSK | Cloud Security Alliance | https://cloudsecurityalliance.org/education/ccsk | $445 (two attempts) | 30–60 h | Nothing | None
+cloudbasics cloudsec frameworks policy risk audit vendor landing iam cloudiam siem cloudlogs cloudnet microseg iac pac posture docker images kube serverless virt
+dspm classify encdata keys dlp api sdlc cicd tm cloudir backup resil zt llmapp
+
+@gicsp | GICSP | GIAC | https://www.giac.org/certifications/global-industrial-cyber-security-professional-gicsp/ | $999 (the SANS course is $9,230 more) | ~90 h (36 of them in the course) | $125 | None
+icsbasics zones otproto otstd otassets otaccess otthreat procsafe net protocols wifi crypto windows linux hardening patching firewalls physical tm policy risk backup irprocess
+
+@sabsa | SABSA Foundation | The SABSA Institute | https://sabsa.org/certification/ | ~$3,760 (course and exam, sold together) | ~40 h (the course) | Nothing | None
+entarch principles strategy program trust patterns review policy frameworks riskbasics risk metrics
+
+@pentest-plus | PenTest+ | CompTIA | https://www.comptia.org/en-us/certifications/pentest/ | $439 | 35–60 h | $50 | None (3 to 4 years advised)
+law method report explain osint recon scan pcap python shell scanning vulns vulnmgmt attack tm exploit passwords
+access injection xss server owasp api burp linpriv winpriv pivot adpen evasion soceng c2 wifiatk cloudattack
+cloudiam escape promptinj advml android ios ottest bt
+
+@gced | GCED | GIAC | https://www.giac.org/certifications/certified-enterprise-defender-gced/ | $999 (the SANS course is $8,780 more) | ~90 h (38 of them in the course) | $125 | None
+attack threats osint hardening automation iam ad auth passwords firewalls ids logs siem detlogic triage netdet pcap surface scan vulnmgmt
+malbasics static dynamic evidence irprocess contain rca
+
+@gcti | GCTI | GIAC | https://www.giac.org/certifications/cyber-threat-intelligence-gcti/ | $999 (the SANS course is $8,780 more) | ~90 h (36 of them in the course) | $125 | None
+ctibasics actors infra osint sharing sat intelwrite strategic attack malbasics logs tls
+
+@cgrc | CGRC | ISC2 | https://www.isc2.org/certifications/cgrc | $599 | 60–120 h | $135 | 2 years
+principles law frameworks policy riskbasics risk gov sector certaudit audit assurance classify privacy vendor metrics vulnmgmt patching
+
+@fortinet-nse4 | Fortinet NSE 4 | Fortinet | https://www.fortinet.com/training-certification | $200 | 40–80 h | $100 (by passing it again) | None
+firewalls ids swg tls dnssec vpn routing sso av sase logs hardening
+
+@cdpse | CDPSE | ISACA | https://www.isaca.org/credentialing/cdpse | $760 (members pay $575, and applying costs $50) | 60–120 h | $85 (members pay $45) | 3 years
+privacy privlaw priveng pets classify holds encdata crypto tls keys iam dlp dspm cloudsec hardening apis logs sdlc tm policy risk vendor contracts
+awareness irprocess breachlaw
+
+@bscp | BSCP | PortSwigger | https://portswigger.net/web-security/certification | $99 (it needs Burp Suite Professional, $499 a year) | 100–250 h (free labs) | ~$20 (by passing it again) | None
+web js burp owasp injection xss access webauth server advweb api logic
+
+@sc-100 | SC-100 | Microsoft | https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/ | $165 | 40–80 h | Nothing (a free online test instead) | An SC-200, SC-300 or SC-500
+zt patterns review entarch landing posture cloudsec cloudiam cloudnet iam entra pam mfa sase edr winsec saas siem soar classify encdata dlp frameworks sector
+tm sdlc cicd api secrets backup ransom resil icsbasics iot vulnmgmt hardening
+
+@issap | ISSAP | ISC2 | https://www.isc2.org/certifications/issap | $599 | 80–150 h | $135 | 7 years (or a CISSP and 2 years)
+entarch patterns trust review zt resil systems tm frameworks policy law sector risk audit iam auth sso pam authz crypto pki keys
+firewalls microseg vpn ddos dcnet cloudnet cloudsec landing physical facility logs siem isolation docker iot icsbasics legacy
+
+@grid | GRID | GIAC | https://www.giac.org/certifications/response-industrial-defense-grid/ | $999 (the SANS course is $9,230 more) | ~90 h (36 of them in the course) | $125 | None
+icsbasics otproto otassets otthreat otir pcap netdet ids ctibasics hunt evidence irprocess
+
+@gcsa | GCSA | GIAC | https://www.giac.org/certifications/cloud-security-automation-gcsa/ | $999 (the SANS course is $8,780 more) | ~90 h (38 of them in the course) | $125 | None
+cicd iac pac docker images kube kuberbac kubenet runtime kubeops secrets cloudiam ciam api posture cloudlogs automation scanning deps signing
+
+@ence | EnCE | OpenText | https://www.opentext.com/learning-services/learning-paths-encase-certifications | $500 | 60–120 h | ~$83 | 1 year (or 64 h of forensics training)
+windows evidence disk winfor testimony crimelaw
+
+@crest-crt | CREST CRT | CREST | https://www.crest-approved.org/skills-certifications-careers/crest-registered-penetration-tester/ | £600 (the CPSA exam comes first, for £275) | 100–200 h | £200 (by passing it again) | None
+method law osint recon scan net passwords windows linux winpriv linpriv owasp injection xss webauth server exploit sql
+
+@cciso | CCISO | EC-Council | https://www.eccouncil.org/train-certify/certified-chief-information-security-officer-cciso/ | From $1,999 (with the online course) | 40–80 h | $80 | 5 years (in three of its five domains)
+program strategy policy frameworks law riskbasics risk quant audit sector grcauto privacy awareness metrics teams board
+budget vendor contracts runsoc irprocess bcp entarch aigov
+
+@gcda | GCDA | GIAC | https://www.giac.org/certifications/certified-detection-analyst-gcda/ | $999 (the SANS course is $8,260 more) | ~85 h (30 of them in the course) | $125 | None
+protocols logs pipes siem query triage soar detlogic behav endtel netdet cloudlogs surface
+
+@gmob | GMOB | GIAC | https://www.giac.org/certifications/mobile-device-security-analyst-gmob/ | $999 (the SANS course is $8,780 more) | ~90 h (36 of them in the course) | $125 | None
+phones android ios masvs mobdev protect workphones mdm mobmal tls re
+
+@crtl | CRTL | Zero-Point Security | https://www.zeropointsecurity.co.uk/course/red-team-ops-ii | £449 (the course and every exam attempt) | 40–80 h | Nothing | None (a CRTO advised)
+c2 evasion tooling internals windows edr
+
+@splunk-defense | Splunk Defense Analyst | Splunk | https://www.splunk.com/en_us/training/certification-track/splunk-certified-cybersecurity-defense-analyst.html | $130 | 30–60 h | ~$43 (by passing it again) | None
+threats attack logs siem query triage detlogic hunt soar irprocess
+
+@osai | OSAI | OffSec | https://www.offsec.com/courses/ai-300/ | $1,749 (the course and exam, sold together) | 65 h (the course) | Nothing | None (an OSCP advised)
+ml llmapp promptinj advml airt rag agents guard aisupply aiinfra method report
+
+@sc-401 | SC-401 | Microsoft | https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/ | $165 | 30–60 h | Nothing (a free online test instead) | None
+classify encdata dlp holds insider saas emailsec mdm triage llmapp
+
+@gime | GIME | GIAC | https://www.giac.org/certifications/ios-macos-examiner-gime/ | $999 (the SANS course is $8,780 more) | ~90 h (36 of them in the course) | $125 | None
+macos unixfor mobfor disk memory evidence logs cloudfor sql malbasics
+
+@cfce | CFCE | IACIS | https://www.iacis.com/certification/cfce/ | $895 (it comes free with the IACIS course) | ~250 h | Not published | 72 h of forensics training
+computers windows evidence disk winfor testimony law crimelaw
+
+@osed | OSED | OffSec | https://www.offsec.com/courses/exp-301/ | $1,749 (the course and exam, sold together) | 932 h (the course) | Nothing | None (C and assembly advised)
+windows c asm internals re memcorr stackx mitig
+
+@pam-analyst | PAM Self-Hosted Analyst [ads still say CyberArk, its old name] | Palo Alto Networks | https://www.paloaltonetworks.com/services/education/palo-alto-networks-pam-sh-analyst | $250 | 40–60 h | $125 (by passing it again) | None
+pam iam auth passwords secrets nhi ad logs
+
+@cidpro | CIDPRO | IDPro | https://idpro.org/cidpro/ | $750 | 40–80 h | Nothing listed | None
+auth tls apis iam ad mfa sso ciam iga pam entra nhi authz zt privacy privlaw
+
+@cdsa | CDSA | Hack The Box | https://academy.hackthebox.com/preview/certifications/htb-certified-defensive-security-analyst | $490 (a year of the course, with the exam) | 100–200 h | Nothing | None
+writing threats attack protocols logs siem query pcap netdet ids endtel triage detlogic sigma hunt ad irprocess contain
+malbasics static dynamic scripts evidence disk memory winfor
+
+@aaism | AAISM | ISACA | https://www.isaca.org/credentialing/aaism | $599 (members pay $459, and applying costs $50) | 40–80 h | Not published | A CISM or CISSP
+aigov ml llmapp promptinj advml rag guard agents aiinfra aisupply risk policy frameworks vendor strategy program metrics classify privacy awareness irprocess
+
+@emapt | eMAPT | INE | https://ine.com/security/certifications/emapt-certification | $599 (with 3 months of the course; the exam alone is $450) | 60–100 h | ~$33 | None (some mobile testing advised)
+phones android ios masvs protect mobmal api burp re report
+
+@cci | CCI | Blockchain Intelligence Group | https://cryptoinvestigatortraining.learnupon.com/store | $999 (the course and exam) | ~20 h (the course) | Nothing listed | None
+blockbasics wallets cryptotrace crimelaw aml crime
+
+@cdp | CDP | Practical DevSecOps | https://www.practical-devsecops.com/certified-devsecops-professional/ | $899 (the course and exam) | 60–100 h | Nothing | None
+git cicd deps sbom scanning secrets iac pac docker images vulnmgmt hardening sdlc automation
+
+@crte | CRTE | Altered Security | https://www.alteredsecurity.com/redteamlab | $299 (30 days of lab, the course and exam) | 60–120 h | Nothing (a free exam instead) | None (a CRTP advised)
+windows ad idpaths pam entra redbasics winpriv pivot passwords adpen evasion deception cloudred
+
+@secai-plus | SecAI+ | CompTIA | https://www.comptia.org/en-us/certifications/secai/ | $298 | 30–60 h | $25 | None (3 to 4 years advised)
+ml llmapp promptinj advml aiinfra rag guard agents aisupply tm classify aisoc aitools triage automation aigov frameworks risk policy
+
+@gcip | GCIP | GIAC | https://www.giac.org/certifications/critical-infrastructure-protection-gcip/ | $999 (the SANS course is $7,650 more) | ~85 h (31 of them in the course) | $125 | None
+gov sector otstd icsbasics zones otaccess mfa auth personnel awareness physical facility patching vulnmgmt logs av policy classify irprocess tabletop backup bcp audit
+
+@crest-cptia | CREST CPTIA | CREST | https://www.crest-approved.org/skills-certifications-careers/crest-practitioner-threat-intelligence-analyst/ | £275 | ~40 h | ~£92 (by passing it again) | None
+ctibasics law osint sat actors sharing intelwrite strategic crime
+
+@isa-62443 | ISA/IEC 62443 Fundamentals | ISA | https://www.isa.org/isa-training/isa-iec-62443-cybersecurity-certificate-program | $1,814 (the course and exam) | ~20 h (the course) | Nothing | None
+icsbasics zones otproto otstd otaccess procsafe policy risk firewalls patching
+
+@ssap | SSAP | SANS | https://www.sans.org/cyber-security-certifications/sans-security-awareness-professional-credential | $719 (the SANS course is $5,250 more) | ~40 h (18 of them in the course) | Not published | None
+human awareness phishsim champions phish policy metrics explain teamwork program
+
+@sacp | SACP | H Layer | https://www.thehlayer.com/about-exam/ | $369 | 30–60 h | $65 | None
+human awareness phishsim champions phish policy metrics explain projects
+
+@caisp | CAISP | Practical DevSecOps | https://www.practical-devsecops.com/certified-ai-security-professional/ | $1,099 (the course and exam) | 60–100 h | Nothing | None
+ml llmapp promptinj advml tm aisupply rag guard agents airt aigov
+
+@gsoc | GSOC | GIAC | https://www.giac.org/certifications/security-operations-certified-gsoc/ | $999 (the SANS course is $8,260 more) | ~85 h (30 of them in the course) | $125 | None
+threats attack web protocols dnssec tls pcap netdet logs siem triage phish emailsec malbasics static dynamic detlogic
+sigma soar automation aitools aisoc secagents aigov irprocess ctibasics runsoc metrics

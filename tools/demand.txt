@@ -1,0 +1,45 @@
+# How many open job ads name each certification. The ads were read on the public job boards of
+# companies that hire through Greenhouse, Lever or Ashby. An ad that is posted twice counts once.
+#   job name | ads read | companies | ads that name no certification | certification and the ads that name it
+#   What only one ad names is left out, except for jobs with fewer than 20 ads. The page shows no percentages for those.
+#   Square brackets hold a note about a certification that has no entry in certs.txt.
+#
+# The menus put the most popular first. Jobs: by how often people searched Google for the title, worldwide, in the
+# 12 months before the count. Certifications: half by the ads in the line "Every job", half by the same kind of searches.
+
+counted 2026-12-23
+
+Every job | 1889 | 902 | 1210 | CISSP 357, CISM 160, OSCP 134, Security+ 124, CISA 107, CCSP 93, GCIH 89, AWS Certified Security – Specialty 85, CRISC 68, CEH 56, CIPP 55, GCFA 54, GCIA 48, OSWE 48, CySA+ 44, CSSLP 44, GPEN 34, CIPM 34, GWAPT 33, SC-500 30, CCNP Security 26, ISO 27001 Lead Auditor 25, OSEP 25, ISO 27001 Lead Implementer 24, CKS 22, GSEC 21, CRTO 21, GCFE 20, Palo Alto NGFW Engineer 20, GREM 19, GXPN 19, SC-200 18, OSCE [now OSCE³, for holding the OSEP, OSWE and OSED] 18, CIPT 18, SC-300 17, AWS Certified Solutions Architect 14, GNFA 14, Google Professional Cloud Security Engineer 14, Okta Certified Professional 13, AIGP 13, GICSP 12, SSCP 11, SABSA Foundation 11, TOGAF 11, CCNA 11, CCSK 11, GCTI 10, GCED 10, SecurityX 10, CFE 10, CGRC 9, Fortinet NSE 4 9, PNPT 8, SC-100 8, Cloud+ 8, CCIE Security 8, BSCP 8, CDPSE 8, CKA 7, ISSAP 7, GWEB 7, GRID 7, ISO 42001 7, Terraform 6, SailPoint [open to its customers and partners only] 6, Network+ 6, EnCE 6, GCSA 6, CMMC assessor 6, CPTS 6, CPA 6, GDAT 6, CREST CRT 6, GMON 5, AWS DevOps 5, PMP 5, OSEE [taught in person only] 5, CRTL 5, Certified Internal Auditor 5, GMOB 5, CCISO 5, Splunk Defense Analyst 5, GCDA 5, CAMS 5, PenTest+ 4, AWS SysOps 4, GCLD 4, ITIL 4, SC-401 4, OSAI 4, CGEIT 4, eWPT 4, PCI QSA 4, HCISPP 4, PAM Self-Hosted Analyst 3, CFCE 3, GIME 3, ISSEP 3, GSNA [paused, nobody can take it now] 3, CHFI 3, BTL1 3, HTB COAE 3, CFCS 3, OSED 3, CIDPRO 3, Elastic 3, CCNA Cybersecurity 3, GDSA 2, Juniper 2, Certified in Cybersecurity 2, eJPT 2, OSWP 2, CTPRP 2, CCOA 2, CCI 2, CrowdStrike 2, GCPN 2, AZ-305 2, CRTP 2, GCFR 2, GSLC 2, CTIA 2, Zscaler 2, CRTE 2, ECIH 2, BTL2 2, CDP 2, PCIP 2, eMAPT 2, GEVA 2, AAISM 2
+
+Penetration tester | 43 | 36 | 19 | OSCP 22, OSWE 15, OSEP 13, GPEN 9, CRTO 7, OSCE [now OSCE³, for holding the OSEP, OSWE and OSED] 5, CEH 4, OSAI 3, GWAPT 3, CREST CRT 3, PNPT 3, GXPN 3, CISSP 2, HTB COAE 2, GMOB 2, OSED 2, OSEE [taught in person only] 2
+SOC analyst | 46 | 33 | 17 | GCIH 21, CySA+ 17, Security+ 15, GCIA 13, CISSP 10, GCFA 9, CEH 6, SC-200 5, BTL1 3, OSCP 3, GCFE 3, GCED 2, GCTI 2, BTL2 2, CCNA Cybersecurity 2, GREM 2
+Head of security | 116 | 111 | 61 | CISSP 52, CISM 47, CISA 15, CCSP 11, CRISC 11, GCIH 8, GCFA 6, ISO 27001 Lead Implementer 4, CIPP 4, CMMC assessor 3, CCISO 3, OSCP 3, ISO 27001 Lead Auditor 2, GCIA 2, ITIL 2, GSEC 2
+Security architect | 81 | 66 | 35 | CISSP 36, CCSP 21, CISM 10, SABSA Foundation 10, OSCP 10, TOGAF 8, SC-500 6, AWS Certified Security – Specialty 6, CSSLP 5, SC-100 4, ISSAP 4, SC-300 3, Security+ 3, OSWE 3, Google Professional Cloud Security Engineer 3, CCIE Security 3, GSEC 2, GCIA 2, CySA+ 2, CIPP 2, ISO 27001 Lead Implementer 2, Elastic 2, CRISC 2, Palo Alto NGFW Engineer 2
+Vulnerability researcher | 44 | 32 | 42 | OSCP 2
+Cloud security engineer | 95 | 80 | 47 | AWS Certified Security – Specialty 30, CISSP 20, CCSP 16, SC-500 12, Security+ 10, CKS 7, AWS Certified Solutions Architect 6, Google Professional Cloud Security Engineer 6, SC-200 5, AWS SysOps 4, CySA+ 4, GCIH 4, OSCP 4, SC-300 3, Terraform 3, AWS DevOps 3, CCSK 3, CEH 3, GCFA 3, CISA 2, CSSLP 2, CCNP Security 2, Palo Alto NGFW Engineer 2
+GRC analyst | 144 | 124 | 51 | CISSP 80, CISA 72, CISM 59, CRISC 45, Security+ 21, ISO 27001 Lead Auditor 19, ISO 27001 Lead Implementer 17, CIPP 14, CCSP 13, CGRC 8, AWS Certified Security – Specialty 8, CCSK 6, CPA 5, ISO 42001 4, AIGP 4, PCI QSA 4, CEH 3, CMMC assessor 3, Certified Internal Auditor 3, CIPT 3, AWS Certified Solutions Architect 3, HCISPP 3, Certified in Cybersecurity 2, CTPRP 2, CGEIT 2, CCISO 2, CIPM 2, GSLC 2, PCIP 2, Cloud+ 2
+Product security engineer | 285 | 224 | 216 | OSCP 35, CSSLP 32, CISSP 28, OSWE 22, GWAPT 21, CEH 13, Security+ 12, AWS Certified Security – Specialty 11, CCSP 9, BSCP 6, CPTS 3, eWPT 3, GWEB 3, CISM 3, CKS 2, GPEN 2, GSEC 2, CISA 2, PNPT 2
+Fraud and abuse analyst | 141 | 108 | 128 | CFE 8, CAMS 5, CFCS 3
+Network security engineer | 49 | 38 | 19 | CCNP Security 20, Palo Alto NGFW Engineer 15, CISSP 14, CCNA 8, Security+ 7, Fortinet NSE 4 7, CCIE Security 6, AWS Certified Security – Specialty 4, GCIH 4, OSCP 2, Juniper 2, GPEN 2, GCIA 2, CCSP 2, GSEC 2, Network+ 2
+Identity engineer | 65 | 52 | 33 | CISSP 16, Okta Certified Professional 11, SC-300 9, CISM 9, SailPoint [open to its customers and partners only] 6, Security+ 5, CCSP 5, PAM Self-Hosted Analyst 3, AWS Certified Security – Specialty 3, TOGAF 3, CIDPRO 3, CRISC 2, SC-500 2
+Threat intelligence analyst | 19 | 18 | 15 | GCTI 2, GCIH 2, CISSP 1, CISM 1, CISA 1, Security+ 1, OSCP 1, SC-200 1, GCIA 1, GOSI 1, CTIA 1
+Digital forensics examiner | 32 | 18 | 17 | GCFA 12, GCFE 12, GREM 9, GCIH 8, CISSP 7, GNFA 6, EnCE 5, GCIA 4, CFCE 3, GDAT 3, GIME 2, Security+ 2
+Cryptography engineer | 9 | 7 | 7 | CISSP 2, CEH 1, Terraform 1
+AI security engineer | 112 | 89 | 81 | CISSP 17, OSCP 8, CISM 8, CCSP 5, CEH 5, CRISC 5, AWS Certified Security – Specialty 5, CSSLP 4, Security+ 3, GXPN 3, OSWE 3, GCIH 2, GPEN 2, OSCE [now OSCE³, for holding the OSEP, OSWE and OSED] 2, AIGP 2, GWAPT 2, ISO 27001 Lead Implementer 2, AAISM 2
+Incident responder | 80 | 55 | 42 | GCIH 29, GCFA 28, CISSP 19, GCIA 16, GCFE 14, GREM 9, Security+ 8, CySA+ 8, GNFA 8, CEH 6, OSCP 4, GICSP 4, SSCP 3, GSEC 3, GRID 3, GDAT 3, PenTest+ 2, Cloud+ 2, GMON 2, GPEN 2, GCED 2, GCTI 2, GCFR 2
+Pipeline and supply chain engineer | 94 | 84 | 55 | CISSP 15, Security+ 12, AWS Certified Security – Specialty 12, CKS 10, CKA 6, AWS Certified Solutions Architect 4, SC-500 4, CCSP 4, OSCP 4, CSSLP 3, GCSA 3, GWAPT 2, Google Professional Cloud Security Engineer 2, AWS DevOps 2, GWEB 2, Terraform 2
+Detection engineer | 45 | 44 | 33 | GCIH 9, GCIA 7, SC-200 4, CySA+ 4, CISSP 4, GCED 3, GCDA 3, GCFA 3, GDAT 2, OSCP 2, GCTI 2, GICSP 2, SC-500 2, Security+ 2
+Red team operator | 23 | 17 | 10 | OSCP 11, CRTO 11, OSEP 9, GPEN 6, OSCE [now OSCE³, for holding the OSEP, OSWE and OSED] 5, GXPN 4, OSWE 4, CRTL 3, CISSP 2, CRTE 2, CREST CRT 2, OSEE [taught in person only] 2
+Endpoint and corporate security engineer | 88 | 82 | 59 | CISSP 18, Security+ 16, CISM 9, OSCP 5, CEH 5, CISA 4, CySA+ 4, GSEC 4, Okta Certified Professional 3, AWS Certified Security – Specialty 3, CCSP 3, SSCP 2, GCIH 2
+Threat hunter | 12 | 11 | 6 | GCIH 5, CEH 3, CISSP 3, OSCP 2, GCIA 2, GCFA 2, GNFA 2, GPEN 2, GREM 1, GMON 1, CySA+ 1, ECIH 1, CCSP 1, SSCP 1, GCTI 1
+Privacy engineer | 65 | 57 | 26 | CIPP 36, CIPM 30, CIPT 15, CISSP 12, CISA 7, AIGP 7, CISM 6, CDPSE 5, CRISC 3, CCSP 2, ISO 42001 2
+Vulnerability management analyst | 41 | 38 | 21 | CISSP 10, OSCP 8, Security+ 8, CISM 6, CySA+ 5, GPEN 4, GWAPT 3, GSEC 3, AWS Certified Security – Specialty 3, GCIH 3, GSNA [paused, nobody can take it now] 2, OSCE [now OSCE³, for holding the OSEP, OSWE and OSED] 2, CEH 2, GXPN 2, GWEB 2, CRISC 2, GEVA 2
+Cybercrime investigator | 12 | 8 | 8 | OSCP 2, Security+ 1, CEH 1, GREM 1, GCTI 1, CCI 1, CISSP 1, EnCE 1, GCIH 1, GCFA 1, GCFE 1
+Malware analyst | 23 | 15 | 17 | GREM 4, CISSP 3, OSCP 2, CEH 2
+Security software engineer | 176 | 108 | 165 | OSCP 8, GXPN 5, CCSP 3, OSCE [now OSCE³, for holding the OSEP, OSWE and OSED] 3, GPEN 3, CISM 2, CCOA 2, CSSLP 2, CCSK 2, GWAPT 2, GMOB 2, AWS Certified Security – Specialty 2, CISSP 2
+Smart contract auditor | 10 | 8 | 10 |
+Data protection engineer | 23 | 20 | 17 | CISSP 4, SC-401 3, CISM 2, SC-200 2, CDPSE 2, CIPM 2
+Hardware security engineer | 16 | 13 | 16 |
+Security awareness lead | 2 | 2 | 2 |
+Mobile security engineer | 13 | 11 | 13 |
+Industrial security engineer | 11 | 5 | 7 | GICSP 3, GRID 3, CISSP 2, OSCP 1, CCNP Security 1, Palo Alto NGFW Engineer 1

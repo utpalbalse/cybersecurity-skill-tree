@@ -1,0 +1,52 @@
+# Jobs, and the topics each route ends at. Everything those topics need is added by itself. The menu on the page has
+# the same order as this file: the job titles that people search for most come first (tools/demand.txt says how).
+#   Job name | topic ids | certifications from certs.txt (optional)
+#   After a certification:  * take this one first   + often recommended for the job   ~ covers at least a third of this plan
+#   Without a + or a ~, at least 5% of the ads for the job have to name it. The build sorts them by how many ads do.
+#
+# A + needs a source: a survey, a forum or a career guide for the job. The first ones came from these, read in December 2026:
+#   penetration tester, red team operator: Wiz Academy, NHI Mgmt Group
+#   SOC analyst, vulnerability management analyst: TryHackMe, StationX, Refonte Learning
+#   detection engineer, threat hunter: NHI Mgmt Group
+#   threat intelligence analyst: Feedly (three analysts), Flare, SOCRadar
+#   digital forensics examiner, cybercrime investigator, malware analyst: CSO, Infosec Institute
+#   incident responder: TechTarget
+#   identity engineer: startwithidentity.com, Zluri
+#   product security engineer, pipeline and supply chain engineer: Blind, MentorCruise
+#   fraud and abuse analyst: Fishbowl
+#   AI security engineer: StationX, Practical DevSecOps (which sells the CAISP)
+#   mobile security engineer: reviews of the eMAPT
+#   industrial security engineer: the SANS survey of 2023 on industrial security
+
+Penetration tester | recon linpriv winpriv pivot adpen api server report | oscp*+ oswe osep gpen crto+ ceh gwapt pnpt+ osai gxpn crest-crt cissp cpts+ pentest-plus~ ejpt~
+SOC analyst | triage query phish pcap edr soar writing | gcih cysa-plus+ security-plus*+ gcia cissp gcfa ceh sc-200+ gcfe btl1+ ccna-cybersecurity~ gsoc~ cdsa~
+Head of security | board program budget crisis | cissp* cism cisa ccsp crisc gcih gcfa cciso~
+Security architect | review zt entarch resil | cissp* ccsp cism togaf sabsa aws-security csslp sc-500 sc-100 issap securityx~
+Vulnerability researcher | fuzz heapx kernel patchdiff mitig | oscp osed~ gxpn~
+Cloud security engineer | landing posture cloudnet cloudlogs kuberbac pac serverless | aws-security cissp ccsp sc-500 security-plus cks aws-architect* google-security sc-200 ccsk~
+GRC analyst | certaudit sector audit vendor grcauto bcp | cissp cisa cism crisc security-plus* iso-auditor iso-implementer cipp ccsp cgrc aws-security cc~
+Product security engineer | sdlc api psirt vdp aicode review | oscp csslp+ cissp oswe+ gwapt security-plus~ ceh bscp*+
+Fraud and abuse analyst | ato bots fraudml safety | cfe*+ cams+
+Network security engineer | sase ids nac ddos netauto microseg | ccnp-security palo-alto cissp ccna* ccie-security security-plus fortinet-nse4 gcih aws-security network-plus~
+Identity engineer | entra iga nhi mfa authz | cissp okta+ sc-300*+ cism security-plus ccsp pam-analyst+ aws-security cidpro+ sc-900~
+Threat intelligence analyst | infra actors sat intelwrite sharing sigma crime | gcti+ gcih security-plus*+ crest-cptia+
+Digital forensics examiner | winfor unixfor memory mobfor netfor testimony | gcfa+ gcfe*+ grem gcih gnfa cissp ence+ cfce+ gcia gime security-plus
+Cryptography engineer | pqc cryptoimpl protodes
+AI security engineer | agents airt rag guard aisupply | cissp oscp cism ccsp~ aaism+ secai-plus+ osai+ caisp+
+Incident responder | contain ransom bec tabletop rca cloudir | gcih*+ gcfa+ cissp gcia gcfe grem gnfa security-plus cysa-plus ceh oscp
+Pipeline and supply chain engineer | cicd signing sbom iac images pac | cissp aws-security security-plus* cks+ cka gcsa+ cdp+
+Detection engineer | dac sigma pipes emul cloudlogs itdr | gcih gcia sc-200*+ cysa-plus cissp gced gcda+ gcfa gcti+ splunk-defense+
+Red team operator | oplead tooling cloudred purple | oscp*+ crto+ osep gpen gxpn oswe crtl cissp crest-crt crte
+Endpoint and corporate security engineer | mdm macos winsec edr browser devicetrust saas | cissp security-plus* cism ceh cysa-plus gsec md-102~ sscp~
+Threat hunter | hunt behav endtel netdet | gcih gcfa+ cissp ceh gcia gnfa gcti+ cysa-plus*+ cdsa~
+Privacy engineer | priveng privlaw dspm encdata | cipp* cipm cipt cissp cisa cism aigp cdpse crisc
+Vulnerability management analyst | vulnmgmt surface patching vulnintel | cissp oscp security-plus* cism cysa-plus+ gsec gpen gwapt aws-security gcih
+Cybercrime investigator | cryptotrace casework disk testimony | cfce+ ence gcfe cci
+Malware analyst | unpack config scripts dotnet | grem*+ cissp ceh
+Security software engineer | tools reliab pac isolation secagents
+Smart contract auditor | defi bridges
+Data protection engineer | dlp dspm insider holds | cissp sc-401* cism cdpse cipm sc-200 sc-900~
+Hardware security engineer | firmware secboot tee provision sidechan
+Security awareness lead | phishsim champions personnel | ssap~ sacp~
+Mobile security engineer | android ios mobdev protect | emapt*+ gmob+
+Industrial security engineer | otaccess otassets otstd otir | gicsp*+ grid+ isa-62443+ cissp gcip+
