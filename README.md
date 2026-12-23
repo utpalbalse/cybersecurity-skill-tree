@@ -1,4 +1,4 @@
-# Cybersecurity skill tree
+# Cybersecurity Skill Tree
 
 A free roadmap for learning cybersecurity. It covers 359 topics and shows what to learn first, where to learn it, what it costs and how long it takes. Most of the links are free.
 

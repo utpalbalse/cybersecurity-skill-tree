@@ -16,7 +16,7 @@ button{cursor:pointer;border-radius:0}
 
 /* Top of the page */
 header .wrap{display:grid;gap:18px 48px;padding-block:28px 24px}
-h1{font-size:max(min(8.9vw,34px),min(5.2vw,52px));font-weight:500;line-height:1.05;letter-spacing:-.02em}
+h1{font-size:max(min(8.6vw,34px),min(5.2vw,52px));font-weight:500;line-height:1.05;letter-spacing:-.02em}
 header p{margin-top:10px;max-width:62ch;color:var(--soft)}
 .tools{display:grid;gap:14px 16px;align-content:end}
 .tools label{display:block;font-size:14px;font-weight:500;margin-bottom:5px}
