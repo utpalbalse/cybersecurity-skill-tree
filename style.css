@@ -1,8 +1,6 @@
 /* White, concrete, black = basic, intermediate, advanced. Yellow = the way to what is picked. */
 @font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken-grotesk.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#f1f1ec);--soft:light-dark(#55554f,#b6b6ae);--plane:light-dark(#d8d8d4,#2c2c2a);--two:light-dark(#d8d8d4,#4c4c48);--line:light-dark(#6b6b64,#96968e);--thin:light-dark(#b9b9b2,#5c5c57);--go:#ffe600;--case:light-dark(#111,#ffe600);--dock:light-dark(#111,#000)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:only light;--bg:#fff;--ink:#111;--soft:#55554f;--plane:#d8d8d4;--two:#d8d8d4;--line:#6b6b64;--thin:#b9b9b2;--go:#ffe600;--case:#111;--dock:#111}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
 .wrap{max-width:1272px;margin:0 auto;padding-inline:16px}
@@ -198,7 +196,7 @@ header p{margin-top:10px;max-width:62ch;color:var(--soft)}
 @media(min-width:1100px){.net{column-gap:46px;--p:200px}.node{font-size:14.5px}.port,.ports h3{font-size:14.5px}.port{font-weight:500}.port small{display:block;font-weight:400}}
 
 /* The picked topic or job, with its links */
-#dock{--quiet:#c9c9c1;--rule:#3b3b37;--under:#8d8d85;position:sticky;bottom:0;z-index:5;background:var(--dock);color:#fff;max-height:56vh;overflow:auto;border-top:1px solid light-dark(#111,#55554f);font-size:15px;line-height:1.4}
+#dock{--quiet:#c9c9c1;--rule:#3b3b37;--under:#8d8d85;position:sticky;bottom:0;z-index:5;background:var(--dock);color:#fff;max-height:56vh;overflow:auto;border-top:1px solid #111;font-size:15px;line-height:1.4}
 #dock .wrap{position:relative;display:grid;gap:10px 34px;padding-block:13px 15px}
 #dock h2{font-size:21px;font-weight:600;line-height:1.2;padding-right:92px;margin-bottom:3px}
 #dock h3{font-size:14px;font-weight:500;color:#c9c9c1}
